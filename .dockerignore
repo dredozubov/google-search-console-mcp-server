@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Source files (we only need build output)
+src/
+
+# Development files
+*.md
+.git/
+.gitignore
+.github/
+tsconfig.json
+.env
+.env.*
+
+# Test files
+test/
+tests/
+*.test.ts
+*.spec.ts
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
