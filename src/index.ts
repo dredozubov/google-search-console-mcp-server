@@ -19,6 +19,7 @@ import * as inspectUrl from './tools/inspect-url.js';
 import * as submitUrl from './tools/submit-url.js';
 import * as comparePeriods from './tools/compare-periods.js';
 import * as batchInspectUrls from './tools/batch-inspect-urls.js';
+import * as detectPerformanceIssues from './tools/detect-performance-issues.js';
 
 // Create OAuth2 client
 const authClient = createAuthClient();
@@ -66,6 +67,12 @@ const tools = [
     description: batchInspectUrls.description,
     inputSchema: batchInspectUrls.inputSchema,
     handler: batchInspectUrls.handler,
+  },
+  {
+    name: detectPerformanceIssues.name,
+    description: detectPerformanceIssues.description,
+    inputSchema: detectPerformanceIssues.inputSchema,
+    handler: detectPerformanceIssues.handler,
   },
 ];
 
