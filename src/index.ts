@@ -18,6 +18,7 @@ import * as getSitemaps from './tools/get-sitemaps.js';
 import * as inspectUrl from './tools/inspect-url.js';
 import * as submitUrl from './tools/submit-url.js';
 import * as comparePeriods from './tools/compare-periods.js';
+import * as findQuickWins from './tools/find-quick-wins.js';
 
 // Create OAuth2 client
 const authClient = createAuthClient();
@@ -59,6 +60,12 @@ const tools = [
     description: comparePeriods.description,
     inputSchema: comparePeriods.inputSchema,
     handler: comparePeriods.handler,
+  },
+  {
+    name: findQuickWins.name,
+    description: findQuickWins.description,
+    inputSchema: findQuickWins.inputSchema,
+    handler: findQuickWins.handler,
   },
 ];
 
