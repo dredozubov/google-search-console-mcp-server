@@ -20,6 +20,7 @@ import * as submitUrl from './tools/submit-url.js';
 import * as comparePeriods from './tools/compare-periods.js';
 import * as batchInspectUrls from './tools/batch-inspect-urls.js';
 import * as detectPerformanceIssues from './tools/detect-performance-issues.js';
+import * as findQuickWins from './tools/find-quick-wins.js';
 
 // Create OAuth2 client
 const authClient = createAuthClient();
@@ -73,6 +74,12 @@ const tools = [
     description: detectPerformanceIssues.description,
     inputSchema: detectPerformanceIssues.inputSchema,
     handler: detectPerformanceIssues.handler,
+  },
+  {
+    name: findQuickWins.name,
+    description: findQuickWins.description,
+    inputSchema: findQuickWins.inputSchema,
+    handler: findQuickWins.handler,
   },
 ];
 
